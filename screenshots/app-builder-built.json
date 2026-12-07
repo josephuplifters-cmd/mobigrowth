@@ -1,0 +1,41 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "MobiGrowth",
+      "hasCanvas": false,
+      "bodyTextLen": 514,
+      "bodyTextHash": "613c75da178cf1f08bdf0fca59e02a7263210f05441faefb53f4bd68006f1289",
+      "bodyTextPrefix": "MobiGrowth Content studio Planner Brand kit Campaigns Studio Wor",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "MobiGrowth",
+      "hasCanvas": false,
+      "bodyTextLen": 500,
+      "bodyTextHash": "152dbd1ee3babab2491040f10cdcc4c484398c4a72623393df2c6007e8ecc892",
+      "bodyTextPrefix": "MobiGrowth Content studio Planner Brand kit Campaigns Studio Wor",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": true,
+  "baselineReasons": [
+    "desktop: body text changed (204 -> 514 chars, hash mismatch)",
+    "mobile: body text changed (196 -> 500 chars, hash mismatch)"
+  ]
+}

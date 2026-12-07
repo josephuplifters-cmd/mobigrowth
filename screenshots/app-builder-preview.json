@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "MobiGrowth",
+      "hasCanvas": false,
+      "bodyTextLen": 204,
+      "bodyTextHash": "9af33e6cfa5457e7f667e0c17d7e0798835315c707571f38ca3964fab9e52e77",
+      "bodyTextPrefix": "MobiGrowth Content studio Planner Brand kit Campaigns Studio Wor",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "MobiGrowth",
+      "hasCanvas": false,
+      "bodyTextLen": 196,
+      "bodyTextHash": "a7c837cde46a418324541eb86c2b5f7a6844e644f44b5a34b4c1138ba4238dad",
+      "bodyTextPrefix": "MobiGrowth Content studio Planner Brand kit Campaigns Studio Wor",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
